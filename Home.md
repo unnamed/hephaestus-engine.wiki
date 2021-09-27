@@ -41,7 +41,7 @@ try (TreeOutputStream output = TreeOutputStream.forFolder(new File("folder"))) {
 ```
 
 Creating views (Bukkit):
-```
+```java
 ModelViewAnimator animator = new DefaultModelViewAnimator(plugin);
 ModelViewRenderer renderer = new AdaptionModule_v1_17_R1().createRenderer(animator);
 
